@@ -1,0 +1,34 @@
+{
+  "id": "r-racing-evolution",
+  "tid": "RREV00001",
+  "n": "R: Racing Evolution",
+  "d": "Unofficial PS Vita port of R: Racing Evolution (GameCube, 2003).",
+  "ld": "Unofficial PS Vita port of the North American GameCube version of R: Racing Evolution. It is a static recompilation, not an emulator: a tool translates the program from your own disc into code that runs directly on the Vita.\n\n- Races run at full speed at about 25 to 35 pictures a second at the recommended 1.25x resolution, measured on one Vita.\n- Smoothed movies, an optional CRT filter and saves.\n\nControls: left stick or D-pad steers, R accelerates, L brakes, Cross confirms, Circle goes back, Square changes the view, Start pauses. Select + L switches the screen filter.\n\nThis is a free fan project, not affiliated with or endorsed by Bandai Namco or Sony. Most of the code was written with an AI assistant (Claude).",
+  "aids": [
+    "anvi097"
+  ],
+  "cid": "ports",
+  "sids": [
+    "racing"
+  ],
+  "v": "0.1.0",
+  "vd": "2026-12-25",
+  "req": "HENkaku/Enso with unsafe homebrew enabled\nlibshacccg.suprx\nYour own disc of the North American version (GRJEAF) as a plain ISO, in ux0:data/rre/\nA PC with VitaSDK to build the VPK\nAbout 1.5 GB free",
+  "sz": 7311086,
+  "st": "Verified",
+  "l": [
+    {
+      "t": "Download",
+      "n": "Source code and build steps (GitHub)",
+      "u": "https://github.com/Anvi097/rre-vita-port/releases/download/psvitaport/rre-vita-v0.1.0.vpk",
+      "sz": 8178893,
+      "rec": true
+    }
+  ],
+  "ic": "https://cdn.phototourl.com/anon/2026-12-26-877769bf-b349-4c57-9505-a7b3f569ab30.png",
+  "ss": [
+    "https://imgs.search.brave.com/WlIBt6OYmVmjHPla-OSCX0gcK-tnKlNoAN2Mfu0oFs8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/bW9ieWdhbWVzLmNv/bS84ZTVlZjU0Ni1j/MjU3LTExZWQtYWI2/Yi0wMjQyMGEwMDAx/OTQud2VicA",
+    "https://imgs.search.brave.com/EQFdE_g2a30YWpWBqW7-6Oa3PnzDp3-K1Q_3kmXggiw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/bW9ieWdhbWVzLmNv/bS81MTdkZWU1MC1h/YjdhLTExZWQtYmQx/My0wMjQyMGEwMDAx/OWMud2VicA",
+    "https://imgs.search.brave.com/s4kaQDnIKkherbMMnbfqDT2tPX9RMfbS2PvAUNg-oBI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly92aXN0/YXBvaW50ZS5uZXQv/aW1hZ2VzL3ItcmFj/aW5nLWV2b2x1dGlv/bi0zLmpwZw"
+  ]
+}
